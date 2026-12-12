@@ -8,7 +8,7 @@ For my final homework, I used Eleventy to bring together my portfolio from the p
 
 ## Build and Preview
 
-Node.js version: 26.13.1
+Node version: 26.13.1
 
 Install dependencies:
 
