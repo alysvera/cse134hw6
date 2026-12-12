@@ -1,3 +1,4 @@
-https://github.com/alysvera/cse134b-hw5
-https://cse-134b-hw-5.netlify.app/
-https://cse-134b-hw-5.netlify.app/projects.html
+https://github.com/alysvera/cse134hw6
+https://cse-134b-hw6.netlify.app/
+https://cse-134b-hw6.netlify.app/projects/
+https://cse-134b-hw6.netlify.app/projects/
