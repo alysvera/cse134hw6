@@ -1,0 +1,25 @@
+[
+    {
+      "title": "Data Science Group Project",
+      "slug": "data-science",
+      "course": "COGS 108",
+      "description": "A collaborative data science project involving data analysis and visualization.",
+      "technologies": ["Python", "Jupyter Notebook"],
+      "github": "https://github.com/COGS108/Group027_WI26"
+    },
+    {
+      "title": "Huffman Compression",
+      "slug": "huffman-compression",
+      "description": "A project implementing Huffman coding to compress and decompress files.",
+      "technologies": ["Data Structures", "Algorithms"],
+      "github": "https://github.com/alysvera/huffman_compression"
+    },
+    {
+      "title": "Physics-Based Animation",
+      "slug": "physics-animation",
+      "course": "CSE 167",
+      "description": "A computer graphics project focused on physics-based animation and particle simulations.",
+      "technologies": ["Python", "Computer Graphics"],
+      "video": "/videos/animation.mov"
+    }
+  ]

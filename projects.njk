@@ -1,0 +1,86 @@
+---
+layout: layout.njk
+title: Projects
+heading: Projects
+---
+
+<script src="/random-facts.js" defer></script>
+
+<section>
+  <h2>my projects</h2>
+
+  {% for project in projects %}
+    <article>
+      <h3>
+        <a href="/projects/{{ project.slug }}/">
+          {{ project.title }}
+        </a>
+      </h3>
+
+      <p>{{ project.description }}</p>
+
+      <ul>
+        {% for technology in project.technologies %}
+          <li>{{ technology }}</li>
+        {% endfor %}
+      </ul>
+
+      {% if project.github %}
+        <p>
+          <a href="{{ project.github }}" target="_blank" rel="noopener">
+            view on github
+          </a>
+        </p>
+      {% endif %}
+    </article>
+  {% endfor %}
+</section>
+
+<section id="about-me-facts">
+  <h2>More About Me and My Projects</h2>
+
+  <p>
+    Learn more about my background, interests, and the concepts
+    behind my projects.
+  </p>
+
+  <random-facts></random-facts>
+
+  <button type="button" id="toggle-details">
+    Show Details
+  </button>
+
+  <noscript>
+    <p>
+      Enable JavaScript to view personal facts and explore
+      project concepts interactively.
+    </p>
+
+    <p>
+      I am a Cognitive Science student minoring in Computer
+      Science at UC San Diego.
+    </p>
+
+    <h3>Additional learning resources</h3>
+
+    <ul>
+      <li>
+        <a href="https://www.geeksforgeeks.org/data-analysis/quick-guide-to-exploratory-data-analysis-using-jupyter-notebook/">
+          Exploratory Data Analysis
+        </a>
+      </li>
+
+      <li>
+        <a href="https://www.geeksforgeeks.org/dsa/huffman-coding-greedy-algo-3/">
+          Huffman Coding
+        </a>
+      </li>
+
+      <li>
+        <a href="https://www.geeksforgeeks.org/computer-graphics/introduction-to-computer-graphics/">
+          Computer Graphics
+        </a>
+      </li>
+    </ul>
+  </noscript>
+</section>

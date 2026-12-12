@@ -1,0 +1,40 @@
+---
+layout: layout.njk
+pagination:
+  data: projects
+  size: 1
+  alias: project
+permalink: "/projects/{{ project.slug }}/index.html"
+eleventyComputed:
+  title: "{{ project.title }}"
+  heading: "{{ project.title }}"
+---
+
+<section>
+  <h2>about this project</h2>
+  <p>{{ project.description }}</p>
+
+  {% if project.video %}
+    <video controls preload="metadata" style="max-width: 100%;">
+      <source src="{{ project.video }}">
+      Your browser does not support video playback.
+    </video>
+  {% endif %}
+
+  <h2>technologies used</h2>
+  <ul>
+    {% for technology in project.technologies %}
+      <li>{{ technology }}</li>
+    {% endfor %}
+  </ul>
+
+  {% if project.github %}
+    <p>
+      <a href="{{ project.github }}" target="_blank" rel="noopener">
+        view on github
+      </a>
+    </p>
+  {% endif %}
+
+  <p><a href="/projects/">back to projects</a></p>
+</section>
