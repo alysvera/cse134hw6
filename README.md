@@ -8,7 +8,7 @@ For my final homework, I used Eleventy to bring together my portfolio from the p
 
 ## Build and Preview
 
-Node version: v26.13.1
+Node.js version: 26.13.1
 
 Install dependencies:
 
@@ -29,6 +29,8 @@ npx @11ty/eleventy --serve
 ```
 
 Local website: http://localhost:8080/
+
+Generated output folder: `_site/`
 
 ## Part 1 - Static Site Generator
 
@@ -60,7 +62,7 @@ updates the project listings and generates a new detail page.
 
 I updated `random-facts.js` to retrieve information about concepts related to my projects using the Wikipedia API. I also included GeeksforGeeks tutorials for additional information and kept my original personal facts. The component handles loading, errors, and retrying requests. The Show Details preference is saved using `localStorage`.
 
-## Interview Questions
+## Portfolio Walkthrough
 
 ### 1. Visitor Task and Design Decisions
 
