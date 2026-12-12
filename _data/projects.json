@@ -15,11 +15,11 @@
       "github": "https://github.com/alysvera/huffman_compression"
     },
     {
-      "title": "Physics-Based Animation",
-      "slug": "physics-animation",
+      "title": "Ray Tracer Animation",
+      "slug": "ray-tracer",
       "course": "CSE 167",
       "description": "A computer graphics project focused on physics-based animation and particle simulations.",
-      "technologies": ["Python", "Computer Graphics"],
+      "technologies": ["Python", "Slang"],
       "video": "/videos/animation.mov"
     }
   ]

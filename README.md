@@ -34,9 +34,27 @@ Local website: http://localhost:8080/
 
 I moved my Home, About, Projects, and Contact pages into Eleventy. All pages share `_includes/layout.njk` and `_includes/footer.njk`.
 
+### Rebuild Check
+
+Changing the footer in `_includes/footer.njk` and rebuilding
+updates the footer across all four pages.
+
+- https://cse-134b-hw6.netlify.app/
+- https://cse-134b-hw6.netlify.app/about/
+- https://cse-134b-hw6.netlify.app/projects/
+- https://cse-134b-hw6.netlify.app/contact/
+
 ## Part 2 - Project Collection
 
 I stored my project information in `_data/projects.json`. The `projects.njk` file generates the project listings, and `project-detail.njk` generates individual project pages.
+
+### Rebuild Check
+
+Adding a new project to `_data/projects.json` and rebuilding
+updates the project listings and generates a new detail page.
+
+- https://cse-134b-hw6.netlify.app/projects/
+- https://cse-134b-hw6.netlify.app/projects/ray-tracer/
 
 ## Part 3 - Web Component
 
